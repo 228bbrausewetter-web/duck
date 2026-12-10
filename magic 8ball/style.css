@@ -1,0 +1,183 @@
+{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+body{
+    display:grid;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    background-color: rgba(0, 0, 0, 0.938);
+
+}
+.ball{
+    width: 300px;
+    height: 300px;
+    background-color: black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.inputfield{
+    display:flex;
+    justify-content: center;
+
+}
+input{
+    position: absolute;
+    top: 65vh;
+    padding: 15px 50px 15px 15px;
+    font-size: 15px;
+    border-radius: 30px;
+    text-align: left;
+
+}
+button{
+    margin:auto;
+    position:absolute;
+    top: 75vh;
+    padding: 10px 80px;
+    font-size: 20px;
+    border-radius: 30px;
+    background-color: rgb(131, 67, 131);
+    color: white;
+
+}
+button:hover{
+    background-color: rgb(85, 0, 85);
+}
+#response{
+    width:70px;
+    color: rgb(0, 0, 0);
+    border-radius: 50%;
+    text-align: center;
+    font-size: 120px;    
+}
+
+.whitesurface{
+    width: 140px;
+    height: 140px;
+    background-color: white;
+    border-radius: 50%;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Glowing background */
+body {
+    text-shadow: 0 0 10px white;
+}
+
+/* Glowing 8 Ball */
+.ball {
+    box-shadow: 
+        0 0 15px purple,
+        0 0 30px purple,
+        0 0 50px violet;
+}
+
+/* Glowing white circle */
+.whitesurface {
+    box-shadow:
+        0 0 10px white,
+        0 0 25px white,
+        0 0 40px violet;
+}
+
+/* Glowing 8 and response text */
+#response {
+    text-shadow:
+        0 0 5px white,
+        0 0 15px violet,
+        0 0 25px purple;
+}
+
+/* Glowing input */
+input {
+    box-shadow:
+        0 0 10px white,
+        0 0 20px violet;
+    outline: none;
+}
+
+/* Glowing button */
+button {
+    box-shadow:
+        0 0 10px rgb(2, 28, 255),
+        0 0 20px rgb(0, 102, 255),
+        0 0 30px rgb(28, 57, 189);
+    transition: 0.3s;
+}
+
+/* Stronger glow when hovering */
+button:hover {
+    box-shadow:
+        0 0 15px violet,
+        0 0 30px violet,
+        0 0 45px purple;
+}
+
+/* Search box */
+input {
+    position: absolute;
+    top: 65vh;
+    padding: 18px 25px;
+    width: 320px;
+    font-size: 16px;
+    border-radius: 30px;
+    text-align: center;
+    background-color: #1b0925;
+    color: white;
+    border: 2px solid rgb(107, 208, 233);
+    outline: none;
+    box-shadow: 0 0 10px purple, 0 0 25px violet;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #c9a3d8;
+}
+
+/* Glow when clicking search */
+input:focus {
+    border-color: white;
+    box-shadow: 0 0 15px violet, 0 0 35px purple;
+}
+
+/* Enter button */
+button {
+    margin: auto;
+    position: absolute;
+    top: 75vh;
+    padding: 13px 85px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #6a0dad, #c000ff);
+    color: white;
+    border: 2px solid violet;
+    box-shadow: 0 0 15px purple;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover */
+button:hover {
+    transform: scale(1.08);
+    background: linear-gradient(45deg, #a000ff, #e000ff);
+    box-shadow: 0 0 20px violet, 0 0 40px purple;
+}
+body {
+    background-image: url("blob:https://chatgpt.co");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
