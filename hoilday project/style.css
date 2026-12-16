@@ -1,0 +1,291 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(to bottom, #252c3a, #60779f);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.santa {
+    position: relative;
+    width: 400px;
+    height: 680px;
+}
+
+/* Santa Hat */
+.hat {
+    position: absolute;
+    top: 0;
+    left: 80px;
+    width: 255px;
+    height: 280px;
+    background: #a91e35;
+    border-radius: 0 100% 0 0;
+}
+
+.hat-ball {
+    position: absolute;
+    top: -15px;
+    left: 5px;
+    width: 60px;
+    height: 60px;
+    background: #999999;
+    border-radius: 50%;
+}
+
+/* White Hat Trim */
+.hat-trim {
+    position: absolute;
+    top: 240px;
+    left: 35px;
+    width: 340px;
+    height: 82px;
+    background: #f5f5f5;
+    border-radius: 35px;
+    z-index: 5;
+}
+
+/* Beard */
+.beard {
+    position: absolute;
+    top: 290px;
+    left: 20px;
+    width: 370px;
+    height: 390px;
+    background: white;
+    clip-path: polygon(0 28%, 12% 0, 88% 0, 100% 28%, 95% 55%, 50% 100%, 5% 55%);
+}
+
+/* Face */
+.face {
+    position: absolute;
+    top: 320px;
+    left: 72px;
+    width: 260px;
+    height: 115px;
+    background: #ffdbc5;
+    border-radius: 20px 20px 45% 45%;
+    z-index: 6;
+}
+
+/* Eyebrows */
+.eyebrow {
+    position: absolute;
+    top: 17px;
+    width: 50px;
+    height: 23px;
+    border-top: 9px solid #171717;
+    border-radius: 50% 50% 0 0;
+}
+
+.left {
+    left: 55px;
+}
+
+.right {
+    right: 55px;
+}
+
+/* Nose */
+.nose {
+    position: absolute;
+    top: 76px;
+    left: 103px;
+    width: 55px;
+    height: 48px;
+    background: #ffbd9e;
+    border-radius: 50%;
+    z-index: 7;
+}
+
+/* Mouth */
+.mouth {
+    position: absolute;
+    top: 117px;
+    left: 96px;
+    width: 68px;
+    height: 34px;
+    background: #333333;
+    border-radius: 0 0 50px 50px;
+    z-index: 7;
+}
+
+/* Red Line */
+.red-line {
+    position: absolute;
+    bottom: 75px;
+    width: 100%;
+    height: 3px;
+    background: #ff1744;
+}
+
+/* NAVBAR */
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 5%;
+    width: 90%;
+    height: 75px;
+    padding: 0 35px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: rgba(255, 255, 255, 0.10);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 18px;
+
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    z-index: 100;
+}
+
+/* LOGO */
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* NAV LINKS */
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 3px;
+    background: #ff1744;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff526e;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* BUTTON */
+.nav-button {
+    text-decoration: none;
+    color: white;
+    background: linear-gradient(135deg, #c91836, #ff526e);
+    padding: 13px 24px;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+    box-shadow: 0 0 15px rgba(255, 23, 68, 0.3);
+}
+
+.nav-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(255, 23, 68, 0.7);
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .nav-button {
+        display: none;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+}
+
+/* SNOWFLAKES */
+#snowContainer {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 20;
+}
+
+.snowflake {
+    position: absolute;
+    top: -30px;
+    color: white;
+    font-size: 20px;
+    animation: snowfall linear forwards;
+    text-shadow: 0 0 10px white;
+}
+
+@keyframes snowfall {
+    0% {
+        transform: translateY(-30px) rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* SNOW BUTTON */
+#snowButton {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    padding: 15px 25px;
+    background: linear-gradient(135deg, #c91836, #ff526e);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255, 23, 68, 0.5);
+    transition: 0.3s;
+    z-index: 110;
+}
+
+#snowButton:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #ff1744;
+}
